@@ -1,0 +1,32 @@
+:root {
+    --color-fondo: #111111;
+    --color-texto: #ffffff;
+    --color-hover: #cccccc;
+    --color-secundario: #888888;
+
+    --fuente-principal: Arial, sans-serif;
+
+    --tamano-logo: 38px;
+    --tamano-enlaces: 16px;
+
+    --espacio-menu: 20px;
+    --padding-header: 10px 30px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    background-color: #ffffff;
+}

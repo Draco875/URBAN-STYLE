@@ -3,121 +3,106 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>URBAN STYLE</title>
-    <link rel="stylesheet" href="style.css">
+    <title>URBAN STYLE - Inicio</title>
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+
     <header class="header">
-        <h1 class="header__logo">URBAN STYLE</h1>
-        <nav class="header__nav">
-            <a class="header__link" href="#inicio">Inicio</a>
-            <a class="header__link" href="#hombres">Hombres</a>
-            <a class="header__link" href="#mujeres">Mujeres</a>
-            <a class="header__link" href="#ofertas">Ofertas</a>
-        </nav>
-    </header>
 
-<main class="main">
-
-    <section class="main__banner">
-        <div class="main__banner-content">
-            <h2 class="main__banner-t0itle">VISTE TU ESTILO</h2>
-
-            <a class="main__banner-button" href="#productos">
-                COMPRAR AHORA
-            </a>
-        </div>
-    </section>
-
-    <section class="main__products" id="productos">
-
-        <h2 class="main__section-title">
-            PRODUCTOS DESTACADOS
-        </h2>
-
-        <div class="main__products-container">
-
-            <div class="main__product">
-                <img
-                    class="main__product-image"
-                    src="imagenes/polera.jpeg"
-                    alt="Polera oversize negra"
-                >
-
-                <h3 class="main__product-name">
-                    POLERA OVERSIZE
-                </h3>
-
-                <p class="main__product-price">
-                    Bs 120
-                </p>
-            </div>
-
-            <div class="main__product">
-                <img class="main__product-image" src="imagenes/pantalon.jpeg" alt="Pantalón cargo beige">
-
-                <h3 class="main__product-name">
-                    PANTALÓN CARGO
-                </h3>
-
-                <p class="main__product-price">
-                    Bs 180
-                </p>
-            </div>
-
-            <div class="main__product">
-                <img
-                    class="main__product-image"
-                    src="imagenes/zapatillas.jpeg"
-                    alt="Zapatillas urbanas"
-                >
-
-                <h3 class="main__product-name">
-                    ZAPATILLAS URBANAS
-                </h3>
-
-                <p class="main__product-price">
-                    Bs 250
-                </p>
-            </div>
-
-        </div>
-    </section>
-
-    <section class="main__offers">
-
-        <h2 class="main__section-title">
-            OFERTAS ESPECIALES
-        </h2>
-
-        <p class="main__offers-text">
-            ¡Aprovecha nuestras promociones y renueva tu estilo!
-        </p>
-
-    </section>
-
-</main>
-
-<footer class="footer">
-
-    <h2 class="footer__logo">
+    <a href="index.html" class="header__logo">
         URBAN STYLE
-    </h2>
+    </a>
 
-    <nav class="footer__nav">
-        <a class="footer__link" href="#nosotros">
-            Sobre nosotros
-        </a>
+    <input
+        type="checkbox"
+        id="menu-toggle"
+        class="header__menu-checkbox"
+    >
 
-        <a class="footer__link" href="#contacto">
-            Contacto
-        </a>
+    <label for="menu-toggle" class="header__menu-button">
+        <span></span>
+        <span></span>
+        <span></span>
+    </label>
 
-        <a class="footer__link" href="#redes">
-            Redes sociales
-        </a>
+    <nav class="header__nav">
+        <a class="header__link" href="index.html">Inicio</a>
+        <a class="header__link" href="hombres.html">Hombres</a>
+        <a class="header__link" href="mujeres.html">Mujeres</a>
+        <a class="header__link" href="ofertas.html">Ofertas</a>
+        <a class="header__link" href="nosotros.html">Nosotros</a>
+        <a class="header__link" href="contacto.html">Contacto</a>
     </nav>
 
-</footer>
+</header>
+
+    <main class="main">
+
+        <section class="main__banner">
+            <div class="main__banner-content">
+                <h2 class="main__banner-title">VISTE TU ESTILO</h2>
+                <a class="main__banner-button" href="comprar.html">
+                    COMPRAR AHORA
+                </a>
+            </div>
+        </section>
+
+        <section class="main__products">
+            <h2 class="main__section-title">
+                PRODUCTOS DESTACADOS
+            </h2>
+
+            <div class="main__products-container">
+
+                <div class="main__product">
+                    <img class="main__product-image"
+                         src="imagenes/polera.jpeg"
+                         alt="Polera oversize negra">
+                    <h3 class="main__product-name">POLERA OVERSIZE</h3>
+                    <p class="main__product-price">Bs 120</p>
+                </div>
+
+                <div class="main__product">
+                    <img class="main__product-image"
+                         src="imagenes/pantalon.jpeg"
+                         alt="Pantalón cargo beige">
+                    <h3 class="main__product-name">PANTALÓN CARGO</h3>
+                    <p class="main__product-price">Bs 180</p>
+                </div>
+
+                <div class="main__product">
+                    <img class="main__product-image"
+                         src="imagenes/zapatillas.jpeg"
+                         alt="Zapatillas urbanas">
+                    <h3 class="main__product-name">ZAPATILLAS URBANAS</h3>
+                    <p class="main__product-price">Bs 250</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="main__offers">
+            <h2 class="main__section-title">OFERTAS ESPECIALES</h2>
+            <p class="main__offers-text">
+                ¡Aprovecha nuestras promociones y renueva tu estilo!
+            </p>
+            <a class="main__banner-button" href="ofertas.html">
+                VER OFERTAS
+            </a>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <h2 class="footer__logo">URBAN STYLE</h2>
+
+        <nav class="footer__nav">
+            <a class="footer__link" href="nosotros.html">Sobre nosotros</a>
+            <a class="footer__link" href="contacto.html">Contacto</a>
+            <a class="footer__link" href="contacto.html">Redes sociales</a>
+        </nav>
+    </footer>
+
 </body>
 </html>
